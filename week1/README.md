@@ -1,0 +1,4 @@
+1.	index_1 is called the Input Slew or transition index. It shows the rate of change of an input voltage from zero to full voltage (e.g., zero to one hundred percent). A long wire would have higher slew or more sluggish signal.
+2.	index_2 refers to the Output Load or Capacitance index. It denotes the combined capacitance that the gate needs to drive, the wires and the gates connected to the output ZN of the gate. Increasing load slows switching. 
+3.	values represents the 2D grid of numbers indicating propagation delay. values will show the gate delay (in nanoseconds, commonly) for all possible combination of an input slew (index_1) and the output capacitance (index_2).
+This is an example of a Non-Linear Delay Model (NLDM) lookup table. EDA tools don’t rely on simulation but refer to a delay table as lookup table.
